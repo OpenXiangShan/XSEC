@@ -36,10 +36,10 @@ miniOS 可在香山、NEMU、Spike 和 QEMU 上运行。用户态测试通过 `f
 
 ### 在 Spike 上运行回归
 
-以下示例需要在 `Verification/miniOS/minios/` 下备好 miniOS 源码，并将 Spike、宿主机 C 编译器和 RISC-V 交叉工具链加入 `PATH`。从 `Verification/` 目录运行以下命令，默认使用 4 个核和 Sv39 分页。
+miniOS 源码位于 `Verification/miniOS/`。将 Spike、宿主机 C 编译器和 RISC-V 交叉工具链加入 `PATH` 后，从 `Verification/` 目录运行以下命令，默认使用 4 个核和 Sv39 分页。
 
 ```bash
-make -C miniOS/minios spike SPIKE=spike TOOLPREFIX=riscv64-linux-gnu- \
+make -C miniOS spike SPIKE=spike TOOLPREFIX=riscv64-linux-gnu- \
   CC="riscv64-linux-gnu-gcc -no-pie"
 ```
 

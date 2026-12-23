@@ -1,0 +1,13 @@
+# Build outputs
+build/
+*.o
+*.elf
+*.bin
+*.asm
+
+# Emulator and debug byproducts
+*.log
+*.dmp
+*.dtb
+*.gcda
+*.gcno
