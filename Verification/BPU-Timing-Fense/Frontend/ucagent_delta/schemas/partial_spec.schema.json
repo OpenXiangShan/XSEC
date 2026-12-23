@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontend-delta/partial-spec-v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "pair_id",
+    "delta_sha256",
+    "chunk_id",
+    "feature_groups",
+    "invariants",
+    "unresolved_delta_point_ids"
+  ],
+  "properties": {
+    "schema": {"const": "frontend-delta-partial-spec/v1"},
+    "feature_groups": {"type": "array"},
+    "invariants": {"type": "array"},
+    "unresolved_delta_point_ids": {"type": "array", "items": {"type": "string"}}
+  }
+}
+

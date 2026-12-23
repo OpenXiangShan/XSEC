@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontend-delta/rtl-delta-v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "pair_id",
+    "delta_sha256",
+    "baseline_build_id",
+    "modified_build_id",
+    "summary",
+    "files",
+    "delta_points"
+  ],
+  "properties": {
+    "schema": {"const": "frontend-delta/v1"},
+    "pair_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "delta_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "summary": {"type": "object"},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "status", "scope", "modules"]
+      }
+    },
+    "delta_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "point_id",
+          "change_kind",
+          "path",
+          "scope",
+          "semantic_status",
+          "eligible_for_coverage_mapping"
+        ],
+        "properties": {
+          "point_id": {"type": "string", "pattern": "^DP_[0-9a-f]{20}$"},
+          "scope": {"enum": ["INCLUDED", "EXCLUDED"]},
+          "semantic_status": {"const": "NEEDS_ANALYSIS"},
+          "eligible_for_coverage_mapping": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}

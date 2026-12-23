@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontend-delta/diff-approval-v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "approved_at",
+    "approver",
+    "pair_id",
+    "delta_sha256",
+    "delta_file_sha256",
+    "baseline_build_id",
+    "modified_build_id"
+  ],
+  "properties": {
+    "schema": {"const": "frontend-delta/v1"},
+    "approver": {"type": "string", "minLength": 1},
+    "pair_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "delta_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "delta_file_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
+

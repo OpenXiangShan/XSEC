@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontend-delta/build-identity-v1",
+  "type": "object",
+  "required": ["schema", "baseline", "modified"],
+  "properties": {
+    "schema": {"const": "frontend-delta/v1"},
+    "created_at": {"type": "string"},
+    "baseline": {"$ref": "#/$defs/build"},
+    "modified": {"$ref": "#/$defs/build"}
+  },
+  "$defs": {
+    "build": {
+      "type": "object",
+      "required": [
+        "build_root",
+        "build_id",
+        "rtl_set_sha256",
+        "artifact_set_sha256",
+        "rtl_files",
+        "artifacts"
+      ],
+      "properties": {
+        "build_root": {"type": "string"},
+        "build_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "rtl_set_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "artifact_set_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "rtl_files": {"type": "array"},
+        "artifacts": {"type": "array"}
+      }
+    }
+  }
+}
+

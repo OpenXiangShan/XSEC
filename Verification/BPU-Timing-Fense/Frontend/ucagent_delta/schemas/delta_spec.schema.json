@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontend-delta/delta-spec-v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "pair_id",
+    "delta_sha256",
+    "feature_groups",
+    "invariants",
+    "unresolved_delta_point_ids"
+  ],
+  "properties": {
+    "schema": {"const": "frontend-delta-spec/v1"},
+    "pair_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "delta_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "feature_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fg_id", "title", "features"],
+        "properties": {
+          "fg_id": {"type": "string"},
+          "title": {"type": "string"},
+          "features": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "fc_id",
+                "title",
+                "intent_status",
+                "delta_point_ids",
+                "occurrence",
+                "semantic_checkers"
+              ],
+              "properties": {
+                "intent_status": {"enum": ["INFERRED", "UNKNOWN"]},
+                "delta_point_ids": {"type": "array", "items": {"type": "string"}},
+                "occurrence": {"type": "object"},
+                "semantic_checkers": {"type": "array", "minItems": 1}
+              }
+            }
+          }
+        }
+      }
+    },
+    "invariants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["assertion_id", "scope", "property", "attempt_condition"]
+      }
+    },
+    "unresolved_delta_point_ids": {"type": "array", "items": {"type": "string"}}
+  }
+}
+

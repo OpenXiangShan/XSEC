@@ -1,0 +1,85 @@
+document,line,point,title,test_file,nodeid,method,result
+sc.md,13,SC-01,全表 counter 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[trained_flush-SC-01],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,13,SC-01,全表 counter 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_train_flush_retrain[SC-01-SC-22-SC-24-SC-25-SC-27],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_0-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_1-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_0-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_1-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_0-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_1-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[imliTable-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,14,SC-02,普通表与 bias way 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[biasTable-distinct_boundaries-SC-02],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,15,SC-03,多 bank 并行与扫描边界,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[parallel_scan-SC-03-SC-22],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_0-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_1-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_0-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_1-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_0-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_1-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[imliTable-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,16,SC-04,扫描期间读写反压,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[biasTable-scan_contention-SC-04],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_0-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_1-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_0-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_1-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_0-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_1-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[imliTable-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,17,SC-05,T 拍残留写回覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[biasTable-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_0-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_1-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_0-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_1-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_0-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_1-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[imliTable-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,23,SC-06,全表 WriteBuffer 清空,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[biasTable-buffer_slots-SC-06],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,24,SC-07,窗口内禁止新入队,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[pending_t0-SC-07],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,24,SC-07,窗口内禁止新入队,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[pending_t1-SC-07-SC-10-SC-18],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,24,SC-07,窗口内禁止新入队,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[pending_t2-SC-07-SC-19],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_0-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_1-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_0-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_1-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_0-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_1-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[imliTable-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,25,SC-08,T 拍出队与 reset 覆盖,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[biasTable-pending_write-SC-05-SC-08],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,26,SC-09,`scThreshold` 全量复位,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[all_thresholds-SC-09],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,27,SC-10,threshold 写污染隔离,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[pending_t1-SC-07-SC-10-SC-18],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,33,SC-11,S1/S2 全 payload 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[prediction_payload-SC-11],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_0-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[pathTable_1-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_0-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[globalTable_1-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_0-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[bwTable_1-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[imliTable-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,34,SC-12,预测 bank mask 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_table_requirements[biasTable-bank_masks-SC-12],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,35,SC-13,五类预测读门控,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[read_gates_hr0-SC-13],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,35,SC-13,五类预测读门控,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[read_gates_hr1-SC-13],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,36,SC-14,`s1ScReadValid` 对齐,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[response_alignment-SC-14],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,37,SC-15,SC 输出等价无效化,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[output_invalidation-SC-15],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,38,SC-16,恢复首拍 holdRead 防泄露,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[first_read-SC-16],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,44,SC-17,T0 训练读阻断,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[train_block_conflict0-SC-17-SC-21],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,44,SC-17,T0 训练读阻断,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[train_block_conflict1-SC-17-SC-21],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,45,SC-18,T1 threshold 更新阻断,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[pending_t1-SC-07-SC-10-SC-18],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,46,SC-19,T2 ScTable update 阻断,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[pending_t2-SC-07-SC-19],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,47,SC-20,T1/T2 payload 清零,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[training_payload-SC-20],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,48,SC-21,训练条件回归,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_training_condition_matrix[SC-21],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,48,SC-21,训练条件回归,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[train_block_conflict0-SC-17-SC-21],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,48,SC-21,训练条件回归,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[train_block_conflict1-SC-17-SC-21],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,54,SC-22,`resetDone` 精确握手,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[parallel_scan-SC-03-SC-22],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,54,SC-22,`resetDone` 精确握手,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_train_flush_retrain[SC-01-SC-22-SC-24-SC-25-SC-27],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,55,SC-23,本地完成后仍隔离,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[hold_global-SC-23],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,56,SC-24,刷新后冷态,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[cold_original_pc-SC-24],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,56,SC-24,刷新后冷态,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_train_flush_retrain[SC-01-SC-22-SC-24-SC-25-SC-27],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,57,SC-25,刷新后重新学习,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[relearn-SC-25],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,57,SC-25,刷新后重新学习,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_train_flush_retrain[SC-01-SC-22-SC-24-SC-25-SC-27],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,58,SC-26,未选中隔离,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_unselected_mask_isolation[SC-26-unselected_quiet],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,58,SC-26,未选中隔离,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_unselected_mask_isolation[SC-26-unselected_active],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,59,SC-27,重复刷新,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[repeat-SC-27],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,59,SC-27,重复刷新,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_train_flush_retrain[SC-01-SC-22-SC-24-SC-25-SC-27],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,36,SC-14,`s1ScReadValid` 对齐,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_module_requirements[response_no_previous_read-SC-14],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,67,SC-28,外部预测器输入隔离,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_external_input_isolation[mbtb-SC-28],dut,NOT_RUN_BY_THIS_REPORT
+sc.md,67,SC-28,外部预测器输入隔离,test_sc_functions.py,src/test/python/Frontend/tests/test_sc_functions.py::test_sc_external_input_isolation[provider-SC-28],dut,NOT_RUN_BY_THIS_REPORT

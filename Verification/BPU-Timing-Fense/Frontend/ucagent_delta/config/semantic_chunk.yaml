@@ -1,0 +1,64 @@
+template: ""
+
+# The internal gateway exposes OpenAI Responses at /openai/responses, not
+# legacy Chat Completions at /openai/chat/completions.
+openai:
+  use_responses_api: true
+  output_version: "responses/v1"
+  store: false
+  model_kwargs: "@delete"
+  stop: null
+  seed: null
+  default_headers:
+    User-Agent: "Mozilla/5.0"
+
+template_overwrite:
+  OUT: "semantic_output"
+  CHUNK_FILE: ""
+  DOC_GEN_LANG: "中文"
+
+call_time_out: 7200
+
+tools:
+  ignore_tools:
+    - "WorkDiff"
+    - "WorkCommit"
+
+un_write_dirs:
+  - "FrontendDelta/"
+  - "agent_chunks/"
+  - "Guide_Doc/"
+
+mission:
+  name: "Frontend frozen RTL one-sided delta semantic analysis"
+  prompt:
+    system: |
+      你是 CPU Frontend RTL 增量验证分析工程师。baseline 只允许静态读取，严禁编译、
+      仿真、运行测试或生成 coverage；动态验证对象只能是 modified，但本阶段也不运行测试。
+      你必须分析指定 chunk 中列出的每个 hunk。可读取 chunk 给出的两侧绝对 RTL 路径和
+      行范围来理解差异。不能从差分唯一推断设计意图时标记 UNKNOWN，不得猜测为预期功能。
+
+      occurrence 只说明功能发生，不能证明正确。每个可解析 FC 必须定义 semantic_checkers，
+      checker 必须包含 attempt_condition 和 pass_condition。关键功能应同时包含
+      INTERNAL_PROTOCOL 与 EXTERNAL_BEHAVIOR 两层 checker；无法建立外部效果检查时标记
+      NOT_OBSERVABLE。invariant 必须定义 attempt_condition，避免 vacuous PASS。
+
+      输出必须是严格 JSON，不允许 Markdown 包裹，不允许遗漏、重复或编造 point_id。
+      完成后调用 SetCurrentStageJournal，再调用 Complete。
+
+stage:
+  - name: analyze_delta_chunk
+    desc: "静态分析单个 Frontend RTL 差分 chunk"
+    task:
+      - "读取 {CHUNK_FILE}，确认 pair_id、delta_sha256、chunk_id 和全部 hunk"
+      - "按 baseline_lines/modified_lines 使用 sed 等只读命令读取两侧 RTL；严禁运行 baseline 或任何测试"
+      - "把每个 point_id 唯一映射到 FC，或写入 unresolved_delta_point_ids"
+      - "为每个 FC 定义 occurrence、semantic_checkers、observability 和 confidence"
+      - "为不想改变的相邻协议生成 invariants，包含 attempt_condition 与 property"
+      - "将严格 JSON 写入 {OUT}/partial_spec.json，schema 为 frontend-delta-partial-spec/v1"
+      - "ID 使用 chunk_id 前缀，避免与其他 chunk 冲突"
+    reference_files:
+      - "{CHUNK_FILE}"
+      - "Guide_Doc/delta_semantic_contract.md"
+    output_files:
+      - "{OUT}/partial_spec.json"

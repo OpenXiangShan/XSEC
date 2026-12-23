@@ -1,0 +1,71 @@
+Frontend_top:
+  Frontend:
+    inner_bpu:
+      fc:
+        - "output [1:0] flushState"
+        - "output [9:0] activeFlushMask"
+        - "output [9:0] io_flushMask"
+        - "output io_contextFlush"
+        - "output io_bpuFlushing"
+        - "output io_resetDone"
+      abtb:
+        - "output io_sramResetDone"
+        - "output io_resetDone"
+      mbtb:
+        - "output io_sramResetDone"
+        - "output io_resetDone"
+      utage:
+        - "output io_sramResetDone"
+        - "output io_resetDone"
+      ubtb:
+        - "output [1:0] entries_0_usefulCnt_value"
+        - "output [1:0] entries_1_usefulCnt_value"
+        - "output [1:0] entries_2_usefulCnt_value"
+        - "output [1:0] entries_3_usefulCnt_value"
+        - "output [1:0] entries_4_usefulCnt_value"
+        - "output [1:0] entries_5_usefulCnt_value"
+        - "output [1:0] entries_6_usefulCnt_value"
+        - "output [1:0] entries_7_usefulCnt_value"
+        - "output [1:0] entries_8_usefulCnt_value"
+        - "output [1:0] entries_9_usefulCnt_value"
+        - "output [1:0] entries_10_usefulCnt_value"
+        - "output [1:0] entries_11_usefulCnt_value"
+        - "output [1:0] entries_12_usefulCnt_value"
+        - "output [1:0] entries_13_usefulCnt_value"
+        - "output [1:0] entries_14_usefulCnt_value"
+        - "output [1:0] entries_15_usefulCnt_value"
+        - "output [1:0] entries_16_usefulCnt_value"
+        - "output [1:0] entries_17_usefulCnt_value"
+        - "output [1:0] entries_18_usefulCnt_value"
+        - "output [1:0] entries_19_usefulCnt_value"
+        - "output [1:0] entries_20_usefulCnt_value"
+        - "output [1:0] entries_21_usefulCnt_value"
+        - "output [1:0] entries_22_usefulCnt_value"
+        - "output [1:0] entries_23_usefulCnt_value"
+        - "output [1:0] entries_24_usefulCnt_value"
+        - "output [1:0] entries_25_usefulCnt_value"
+        - "output [1:0] entries_26_usefulCnt_value"
+        - "output [1:0] entries_27_usefulCnt_value"
+        - "output [1:0] entries_28_usefulCnt_value"
+        - "output [1:0] entries_29_usefulCnt_value"
+        - "output [1:0] entries_30_usefulCnt_value"
+        - "output [1:0] entries_31_usefulCnt_value"
+      phr:
+        - "output [8:0] io_s0_foldedPhr_hist_7_foldedHist"
+        - "output [8:0] io_trainFoldedPhr_hist_7_foldedHist"
+      tage:
+        - "input [8:0] io_fromPhr_foldedPathHist_hist_7_foldedHist"
+        - "input [8:0] io_fromPhr_foldedPathHistForTrain_hist_7_foldedHist"
+      commonHR:
+        - "output io_s0_commonHR_valid"
+        - "output [15:0] io_s0_commonHR_ghr"
+        - "output [7:0] io_s0_commonHR_bw"
+        - "output [7:0] io_s0_imli"
+      sc:
+        - "input io_commonHR_valid"
+        - "input [15:0] io_commonHR_ghr"
+        - "input [7:0] io_commonHR_bw"
+        - "input [7:0] io_imli"
+      uras:
+        - "output io_specOut_isCanUse"
+        - "output [48:0] io_specOut_retTarget_addr"

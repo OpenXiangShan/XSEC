@@ -1,0 +1,17 @@
+{
+  "schema": "frontend-delta-coverage-policy/v1",
+  "thresholds": {
+    "line": 95.0,
+    "branch": 90.0,
+    "expr": 90.0,
+    "toggle": 80.0
+  },
+  "signoff_kinds": [
+    "line"
+  ],
+  "feature_review": {
+    "status": "AWAITING_REVIEW",
+    "approved_feature_ids": []
+  },
+  "waivers": []
+}
